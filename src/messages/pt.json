@@ -451,15 +451,15 @@
           "description": "Ajuda com a Crudo: como falar comigo, restaurar compras e onde ficam os seus dados."
         },
         "statement": "Algo não está a funcionar, ou tem uma questão sobre a Crudo? Escreva-me diretamente.",
-        "updated": "Última atualização a 18 de setembro de 2026",
+        "updated": "Última atualização a 21 de setembro de 2026",
         "sections": [
           {
             "heading": "Como falar comigo",
             "body": "Envie um email para pedrofeiteira.dev@gmail.com ou use o formulário de contacto. Leio tudo e respondo em dois dias úteis.\n\nSe estiver a comunicar um problema, indicar o seu dispositivo, a versão do iOS e o que estava a fazer na altura permite-me dar-lhe uma resposta útil muito mais depressa."
           },
           {
-            "heading": "Compras e restauro",
-            "body": "A base de dados completa de alimentos é uma compra única — não há subscrição. Se já a comprou, neste ou noutro dispositivo, toque em Restaurar compra na página de compra ou nas Definições e ela volta sem custo adicional.\n\nAs gorjetas são opcionais, não desbloqueiam nada e não são restauradas.\n\nOs reembolsos são tratados pela Apple e não por mim, em reportaproblem.apple.com."
+            "heading": "Subscrições e restauro",
+            "body": "A base de dados completa de alimentos é uma subscrição mensal ou anual, gerida pela Apple. Se já subscreveu, neste ou noutro dispositivo, toque em Restaurar na página de subscrição e o acesso volta sem custo adicional.\n\nPara alterar ou cancelar, abra Definições › Conta Apple › Subscrições no iPhone, ou toque em Gerir subscrição nas Definições da Crudo. O cancelamento tem de ser feito pelo menos 24 horas antes do fim do período.\n\nAs gorjetas são opcionais, não desbloqueiam nada e não são restauradas.\n\nOs reembolsos são tratados pela Apple, em reportaproblem.apple.com."
           },
           {
             "heading": "Os seus dados",
@@ -473,7 +473,7 @@
           "description": "A Crudo não recolhe dados pessoais. Tudo fica no seu dispositivo."
         },
         "statement": "A Crudo não recolhe absolutamente nenhum dado pessoal.",
-        "updated": "Última atualização a 18 de setembro de 2026",
+        "updated": "Última atualização a 21 de setembro de 2026",
         "sections": [
           {
             "heading": "Quem é o responsável",
@@ -485,7 +485,11 @@
           },
           {
             "heading": "Compras",
-            "body": "As compras e as gorjetas são tratadas exclusivamente pela Apple. Nunca vejo os seus dados de pagamento, e a Apple comunica-me apenas totais de vendas anónimos."
+            "body": "As subscrições e as gorjetas são tratadas exclusivamente pela Apple. Nunca vejo os seus dados de pagamento. A aplicação apenas pergunta à Apple se existe uma subscrição válida para a Conta Apple do dispositivo e guarda essa resposta localmente. A Apple comunica-me apenas totais de vendas anónimos."
+          },
+          {
+            "heading": "Notificações e Atividades Ao Vivo",
+            "body": "Se iniciar um temporizador de descongelação, a Crudo agenda notificações locais e pode mostrar uma Atividade Ao Vivo no ecrã bloqueado. São criadas e entregues no seu dispositivo, sem servidor de notificações, e nenhum dado sai do dispositivo."
           },
           {
             "heading": "Se me escrever",

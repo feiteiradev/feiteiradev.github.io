@@ -451,15 +451,15 @@
           "description": "Help with Crudo: how to reach me, restoring purchases and where your data lives."
         },
         "statement": "Something not working, or a question about Crudo? Write to me directly.",
-        "updated": "Last updated 18 September 2026",
+        "updated": "Last updated 21 September 2026",
         "sections": [
           {
             "heading": "Getting in touch",
             "body": "Email pedrofeiteira.dev@gmail.com, or use the contact form. I read everything and reply within two working days.\n\nIf you are reporting a problem, telling me your device, your iOS version and what you were doing at the time will get you a useful answer much faster."
           },
           {
-            "heading": "Purchases and restoring",
-            "body": "The full food database is a single one-time purchase — there is no subscription. If you have bought it before, on this device or another one, tap Restore Purchase on the paywall or in Settings and it will come back at no extra cost.\n\nTips are optional, unlock nothing and are not restored.\n\nRefunds are handled by Apple rather than by me, at reportaproblem.apple.com."
+            "heading": "Subscriptions and restoring",
+            "body": "The full food database is a monthly or yearly subscription, managed by Apple. If you have subscribed before, on this device or another one, tap Restore on the subscription page and your access comes back at no extra cost.\n\nTo change or cancel, open Settings › Apple Account › Subscriptions on your iPhone, or tap Manage subscription in Crudo's Settings. Cancelling must be done at least 24 hours before the period ends.\n\nTips are optional, unlock nothing and are not restored.\n\nRefunds are handled by Apple, at reportaproblem.apple.com."
           },
           {
             "heading": "Your data",
@@ -473,7 +473,7 @@
           "description": "Crudo collects no personal data. Everything stays on your device."
         },
         "statement": "Crudo collects no personal data at all.",
-        "updated": "Last updated 18 September 2026",
+        "updated": "Last updated 21 September 2026",
         "sections": [
           {
             "heading": "Who is responsible",
@@ -485,7 +485,11 @@
           },
           {
             "heading": "Purchases",
-            "body": "Purchases and tips are handled entirely by Apple. I never see your payment details, and Apple tells me only anonymous sales totals."
+            "body": "Subscriptions and tips are handled entirely by Apple. I never see your payment details. The app only asks Apple whether a valid subscription exists for the device's Apple Account, and stores that answer locally. Apple tells me only anonymous sales totals."
+          },
+          {
+            "heading": "Notifications and Live Activities",
+            "body": "If you start a thawing timer, Crudo schedules local notifications and may show a Live Activity on your Lock Screen. They are created and delivered on your device, with no push server, and no data leaves the device."
           },
           {
             "heading": "Writing to me",
