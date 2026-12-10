@@ -8,9 +8,11 @@ import { Moon, Sun, Menu, X } from "lucide-react"
 import { useTheme } from "next-themes"
 
 import LanguageSwitcher from "@/components/LanguageSwitcher"
+import { Button } from "@/components/ui/button"
 import { appsPath, routePath, type RouteKey } from "../../../lib/routes"
 
-const PAGE_NAV_KEYS: RouteKey[] = ["work", "services", "resume", "contact"]
+// Personal site first (Dec 2026): services left the menu; contact is the button.
+const PAGE_NAV_KEYS: RouteKey[] = ["work", "resume"]
 
 export default function Header() {
   const [mobileNavOpen, setMobileNavOpen] = React.useState(false)
@@ -34,12 +36,13 @@ export default function Header() {
           </div>
 
           {/* Desktop: the nav starts on the axis. */}
-          <div className="hidden lg:col-span-7 lg:col-start-4 lg:block lg:pl-8">
+          <div className="hidden lg:col-span-6 lg:col-start-4 lg:block lg:pl-8">
             <Navigation />
           </div>
-          <div className="hidden items-center justify-end gap-1 lg:col-span-2 lg:flex">
+          <div className="hidden items-center justify-end gap-1 lg:col-span-3 lg:flex">
             <LanguageSwitcher />
             <DarkModeToggle />
+            <ContactButton />
           </div>
 
           <div className="col-span-2 flex justify-end md:col-span-4 lg:hidden">
@@ -62,6 +65,7 @@ export default function Header() {
           >
             <div className="frame py-4">
               <Navigation mobile onNavigate={() => setMobileNavOpen(false)} />
+              <ContactButton mobile onNavigate={() => setMobileNavOpen(false)} />
               <div className="mt-4 flex items-center gap-1 border-t border-rule/15 pt-4">
                 <LanguageSwitcher />
                 <DarkModeToggle />
@@ -119,6 +123,18 @@ function Navigation({ mobile = false, onNavigate }: { mobile?: boolean; onNaviga
         })}
       </ul>
     </nav>
+  )
+}
+
+function ContactButton({ mobile = false, onNavigate }: { mobile?: boolean; onNavigate?: () => void }) {
+  const t = useTranslations("navigation")
+  const locale = useLocale()
+  return (
+    <Button asChild className={mobile ? "mt-4 h-12 w-full text-base font-semibold" : "ml-2 font-semibold"}>
+      <Link href={routePath("contact", locale)} onClick={onNavigate}>
+        {t("contact")}
+      </Link>
+    </Button>
   )
 }
 

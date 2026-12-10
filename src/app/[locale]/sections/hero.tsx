@@ -2,121 +2,78 @@
 
 import Link from "next/link"
 import { useLocale, useTranslations } from "next-intl"
-import { ArrowUpRight, Braces, FileUser, Hammer, Headset, type LucideIcon } from "lucide-react"
+import { Button } from "@/components/ui/button"
+import { SOCIAL_LINKS } from "../../../lib/constants"
 import { routePath } from "../../../lib/routes"
 
+const SOCIAL_NAMES: Record<string, string> = { linkedin: "LinkedIn", github: "GitHub", x: "X", instagram: "Instagram (feit)" }
+
 /**
- * The first viewport is a portrait-led split. Left of the axis, the portrait
- * as a full grid module; right of it, the name, one line of promise and the
- * two doors. Under them, hung from the axis like the doors, the client work,
- * each marked by a line icon in the accent. The apps have their own section
- * right below, so they are not repeated here.
+ * Portrait first (concept 01H): the name and what Pedro does on the left, the
+ * real photograph on the right with what he is working on right now pinned to
+ * it. Two actions, the profiles under them; nothing else on the first screen.
  */
 export default function Hero() {
   const t = useTranslations("hero")
-  const tHome = useTranslations("home")
   const locale = useLocale()
-  const work = `${routePath("work", locale)}#cases`
-
-  const index: { id: string; name: string; Icon: LucideIcon }[] = [
-    { id: "aircall", name: tHome("index.aircall.name"), Icon: Headset },
-    { id: "engineai", name: tHome("index.engineai.name"), Icon: Braces },
-  ]
 
   return (
-    <section className="frame grid12 gap-y-10 pt-8 pb-16 lg:gap-y-0 lg:pt-10">
-      {/* The portrait fills its three columns and the full height of the
-          column beside it: a module of the grid, not a thumbnail. */}
-      <div
-        className="rise relative col-span-4 aspect-[4/3] overflow-hidden md:col-span-3 md:aspect-[3/4] lg:col-span-3 lg:row-span-3 lg:aspect-auto lg:min-h-[28rem]"
-        style={{ animationDelay: "120ms" }}
-      >
+    <section className="frame grid items-center gap-12 pt-10 pb-20 lg:min-h-[calc(100svh-4rem)] lg:grid-cols-[minmax(0,1fr)_minmax(0,32rem)] lg:gap-16 lg:py-12">
+      <div className="flex flex-col gap-7">
+        <h1 className="display-name">
+          <span className="line block">Pedro Feiteira</span>
+          <span className="line mt-4 block text-[clamp(1.5rem,1rem+1.6vw,2.5rem)] font-medium leading-tight tracking-[-0.025em] text-primary">
+            {t("role")}
+          </span>
+        </h1>
+        <p className="rise max-w-[36rem] text-lg leading-relaxed text-muted-foreground lg:text-xl" style={{ animationDelay: "200ms" }}>
+          {t("intro")}
+        </p>
+        <div className="rise flex flex-col gap-3 sm:flex-row" style={{ animationDelay: "280ms" }}>
+          <Button asChild size="lg" className="h-14 px-6 text-base font-semibold">
+            <Link href={routePath("work", locale)}>{t("primary")}</Link>
+          </Button>
+          <Button asChild size="lg" variant="outline" className="h-14 px-6 text-base">
+            <Link href={routePath("resume", locale)}>{t("secondary")}</Link>
+          </Button>
+        </div>
+        <nav aria-label={t("socialLabel")} className="rise flex gap-2.5" style={{ animationDelay: "360ms" }}>
+          {SOCIAL_LINKS.map(({ href, icon }) => {
+            const mask = `url(/icons/${icon}.svg) center / contain no-repeat`
+            return (
+              <a
+                key={icon}
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={SOCIAL_NAMES[icon]}
+                className="flex h-12 w-12 items-center justify-center rounded-full border border-border bg-card text-foreground transition-[transform,color,border-color] duration-300 hover:-translate-y-0.5 hover:border-primary hover:text-primary"
+              >
+                <span aria-hidden="true" className="h-5 w-5 bg-current" style={{ mask, WebkitMask: mask }} />
+              </a>
+            )
+          })}
+        </nav>
+      </div>
+
+      <div className="rise relative mx-auto w-full max-w-[32rem]" style={{ animationDelay: "120ms" }}>
         {/* eslint-disable-next-line @next/next/no-img-element -- static export, pre-sized webp */}
         <img
           src="/profile-portrait.webp"
           alt={t("profileAlt")}
           width={720}
           height={960}
-          className="absolute inset-0 h-full w-full object-cover object-[50%_25%]"
+          className="aspect-[3/4] w-full rounded-[1.5rem] object-cover object-[50%_25%]"
         />
+        <div className="absolute inset-x-4 bottom-4 flex flex-col gap-1 rounded-2xl border border-border bg-card/95 p-5 shadow-[0_18px_40px_rgba(0,0,0,0.35)] backdrop-blur-sm sm:inset-x-auto sm:-left-10 sm:bottom-12 sm:w-[22rem]">
+          <span className="flex items-center gap-2.5 text-sm font-medium text-primary">
+            <span aria-hidden="true" className="h-2 w-2 rounded-full bg-primary motion-safe:animate-pulse" />
+            {t("now.label")}
+          </span>
+          <span className="text-lg font-semibold">{t("now.title")}</span>
+          <span className="text-[15px] text-muted-foreground">{t("now.body")}</span>
+        </div>
       </div>
-
-      <div className="col-span-4 row-start-1 md:col-span-5 md:row-start-auto lg:col-span-9 lg:col-start-4 lg:pl-8">
-        <h1 className="display-name">
-          <span className="line block">Pedro</span>
-          <span className="line block">Feiteira</span>
-        </h1>
-        <p className="rise mt-5 text-lg text-muted-foreground" style={{ animationDelay: "200ms" }}>
-          {tHome("caption")}
-        </p>
-      </div>
-
-      <p
-        className="rise col-span-4 max-w-[40ch] text-2xl font-medium leading-snug tracking-tight md:col-span-8 lg:col-span-7 lg:col-start-4 lg:mt-6 lg:pl-8 lg:text-3xl"
-        style={{ animationDelay: "280ms" }}
-      >
-        {t("tagline")}
-      </p>
-
-      <nav
-        aria-label={t("doorsLabel")}
-        className="col-span-4 grid grid-cols-1 gap-x-6 self-end md:col-span-8 md:grid-cols-2 lg:col-span-9 lg:col-start-4 lg:mt-8 lg:pl-8"
-      >
-        <Door Icon={FileUser} door="hire" href={routePath("resume", locale)} delay={360} />
-        <Door Icon={Hammer} door="build" href={routePath("services", locale)} delay={420} />
-      </nav>
-
-      <ol aria-label={tHome("indexLabel")} className="col-span-4 grid gap-x-6 md:col-span-8 md:grid-cols-2 lg:col-span-9 lg:col-start-4 lg:mt-10 lg:pl-8">
-        {index.map(({ Icon, ...item }, i) => (
-          <li key={item.id} className="rise" style={{ animationDelay: `${480 + i * 70}ms` }}>
-            <Link
-              href={work}
-              className="group relative grid h-full grid-cols-[3.25rem_1fr] items-start gap-x-3 border-t border-rule/15 pt-4 pb-5 transition-colors duration-500 hover:bg-primary/[0.04] hairline-draw lg:pr-4"
-            >
-              <Icon
-                className="mt-1 h-7 w-7 text-primary transition-transform duration-500 ease-[cubic-bezier(.16,1,.3,1)] group-hover:translate-x-1"
-                strokeWidth={1.25}
-                aria-hidden="true"
-              />
-              <span className="flex flex-col gap-1">
-                <span className="text-xl font-semibold leading-tight tracking-tight">{item.name}</span>
-                <span className="text-sm text-muted-foreground">{tHome(`index.${item.id}.meta`)}</span>
-              </span>
-            </Link>
-          </li>
-        ))}
-      </ol>
     </section>
-  )
-}
-
-/**
- * The two ways in: a recruiter heads for the résumé, a client for services.
- * App users never need a door; they arrive from the App Store.
- */
-function Door({ Icon, door, href, delay }: { Icon: LucideIcon; door: "hire" | "build"; href: string; delay: number }) {
-  const t = useTranslations("hero.doors")
-
-  return (
-    <Link
-      href={href}
-      className="rise group relative grid grid-cols-[3.25rem_1fr_auto] items-start gap-x-3 border-t-2 border-rule py-5 transition-colors duration-500 hover:bg-primary/[0.04] hairline-draw hairline-draw-thick"
-      style={{ animationDelay: `${delay}ms` }}
-    >
-      <Icon
-        className="mt-1 h-7 w-7 text-primary transition-transform duration-500 ease-[cubic-bezier(.16,1,.3,1)] group-hover:translate-x-1"
-        strokeWidth={1.25}
-        aria-hidden="true"
-      />
-      <span className="flex flex-col gap-1">
-        <span className="text-2xl font-semibold tracking-tight lg:text-3xl">{t(`${door}.title`)}</span>
-        <span className="text-muted-foreground">{t(`${door}.body`)}</span>
-      </span>
-      <ArrowUpRight
-        className="mt-1 h-6 w-6 transition-transform duration-500 ease-[cubic-bezier(.16,1,.3,1)] group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-primary"
-        strokeWidth={1.5}
-        aria-hidden="true"
-      />
-    </Link>
   )
 }

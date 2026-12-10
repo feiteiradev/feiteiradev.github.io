@@ -29,6 +29,9 @@ export const IDENTITY = {
   x: "https://x.com/feiteiradev",
   xLabel: "x.com/feiteiradev",
   xUser: "feiteiradev",
+  // feit's account, not a personal one: Pedro's call, 10 Dec 2026.
+  instagram: "https://www.instagram.com/feitxyz/",
+  instagramLabel: "instagram.com/feitxyz",
   // Deliberately no phone: Pedro's call, 24 Aug 2026. Email, LinkedIn and the
   // contact form are the routes in.
 } as const
@@ -38,6 +41,7 @@ export const SOCIAL_LINKS = [
   { icon: "linkedin", href: IDENTITY.linkedin, label: IDENTITY.linkedinLabel },
   { icon: "github", href: IDENTITY.github, label: IDENTITY.githubLabel },
   { icon: "x", href: IDENTITY.x, label: IDENTITY.xLabel },
+  { icon: "instagram", href: IDENTITY.instagram, label: IDENTITY.instagramLabel },
 ] as const
 
 // Contact form constants
