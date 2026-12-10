@@ -57,9 +57,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     { title: string; description: string; ogLocale: string }
   > = {
     en: {
-      title: "Pedro Feiteira · Software engineer in Lisbon",
+      title: "Pedro Feiteira · Software engineer",
       description:
-        "Software engineer in Lisbon. I build the AI behind Aircall's customer support, and feit, two iPhone apps of my own for people who train.",
+        "Software engineer. I build the AI behind Aircall's customer support, and feit, two iPhone apps of my own for people who train.",
       ogLocale: "en_US",
     },
     pt: {
