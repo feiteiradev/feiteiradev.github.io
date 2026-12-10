@@ -6,7 +6,9 @@ import { Button } from "@/components/ui/button"
 import { SOCIAL_LINKS } from "../../../lib/constants"
 import { routePath } from "../../../lib/routes"
 
-const SOCIAL_NAMES: Record<string, string> = { linkedin: "LinkedIn", github: "GitHub", x: "X", instagram: "Instagram (feit)" }
+const SOCIAL_NAMES: Record<string, string> = { linkedin: "LinkedIn", github: "GitHub", x: "X" }
+// Instagram is feit's account, not Pedro's: it stays in the footer and on /apps, not here.
+const HERO_SOCIALS = SOCIAL_LINKS.filter(({ icon }) => icon !== "instagram")
 
 /**
  * Portrait first (concept 01H): the name and what Pedro does on the left, the
@@ -38,7 +40,7 @@ export default function Hero() {
           </Button>
         </div>
         <nav aria-label={t("socialLabel")} className="rise flex gap-2.5" style={{ animationDelay: "360ms" }}>
-          {SOCIAL_LINKS.map(({ href, icon }) => {
+          {HERO_SOCIALS.map(({ href, icon }) => {
             const mask = `url(/icons/${icon}.svg) center / contain no-repeat`
             return (
               <a

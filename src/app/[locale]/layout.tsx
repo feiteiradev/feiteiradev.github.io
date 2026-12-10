@@ -63,9 +63,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       ogLocale: "en_US",
     },
     pt: {
-      title: "Pedro Feiteira · Engenheiro de software em Lisboa",
+      title: "Pedro Feiteira · Engenheiro de software",
       description:
-        "Engenheiro de software em Lisboa. Construo a IA do apoio ao cliente da Aircall, e a feit, duas apps de iPhone minhas para quem treina.",
+        "Engenheiro de software. Construo a IA do apoio ao cliente da Aircall, e a feit, duas apps de iPhone minhas para quem treina.",
       ogLocale: "pt_PT",
     },
   };
