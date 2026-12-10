@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next"
 import { locales } from "@i18n/config"
 import { SHOWCASES } from "../lib/data/showcases"
 import { SITE_URL } from "../lib/constants"
-import { APPS, APP_DOCS, ROUTE_KEYS, appPath, appsPath, routePath, routeSlug } from "../lib/routes"
+import { ROUTE_KEYS, appsPath, routePath, routeSlug } from "../lib/routes"
 
 // output: "export" needs this stated explicitly for metadata routes.
 export const dynamic = "force-static"
@@ -60,16 +60,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     alternates: alternates(appsPath),
   }))
 
-  const apps: MetadataRoute.Sitemap = APPS.flatMap((app) =>
-    [undefined, ...APP_DOCS].flatMap((doc) =>
-      locales.map((locale) => ({
-        url: `${SITE_URL}${appPath(app, locale, doc)}`,
-        changeFrequency: "monthly" as const,
-        priority: doc ? 0.3 : 0.7,
-        alternates: alternates((l) => appPath(app, l, doc)),
-      })),
-    ),
-  )
-
-  return [...home, ...pages, ...demos, ...appsIndex, ...apps]
+  return [...home, ...pages, ...demos, ...appsIndex]
 }

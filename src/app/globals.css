@@ -30,69 +30,69 @@
   --color-ring: var(--ring);
   --color-rule: var(--rule);
 
-  /* One grotesk for the whole site. Geist Mono stays only for the concept
-     demos, which carry their own brands. */
-  --font-sans: var(--font-grotesk);
+  /* Geist carries the whole site; Geist Mono is for status labels and the
+     concept demos' own brands. */
+  --font-sans: var(--font-geist);
   --font-mono: var(--font-geist-mono);
 
-  /* Square corners are the world; the shadcn scale collapses to zero. */
-  --radius-sm: 0px;
-  --radius-md: 0px;
-  --radius-lg: 0px;
-  --radius-xl: 0px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
 }
 
-/* Cool paper, ink, one ultramarine. The accent signals and nothing else:
-   index numerals, links, the active state, the primary action. */
+/* Night ground, one green. Dark is the default (01H); light keeps the same
+   green, darkened to pass contrast on paper. The accent signals and nothing
+   else: links, the active state, the primary action, the live dot. */
 :root {
-  --radius: 0px;
-  --background: #f2f3f0;
-  --foreground: #0e0f0d;
-  --card: #f7f8f5;
-  --card-foreground: #0e0f0d;
-  --popover: #f7f8f5;
-  --popover-foreground: #0e0f0d;
-  --primary: #2b47f5;
+  --radius: 10px;
+  --background: #f4f5f0;
+  --foreground: #121511;
+  --card: #ffffff;
+  --card-foreground: #121511;
+  --popover: #ffffff;
+  --popover-foreground: #121511;
+  --primary: #2f7a12;
   --primary-foreground: #ffffff;
-  --secondary: #e4e6e0;
-  --secondary-foreground: #0e0f0d;
-  --muted: #e4e6e0;
-  --muted-foreground: #565b53;
-  --accent: #e4e6e0;
-  --accent-foreground: #0e0f0d;
-  --destructive: #c2361f;
-  --border: #d3d6cf;
-  --input: #bfc3ba;
-  --ring: #2b47f5;
-  --rule: #0e0f0d;
-  --mesh-1: #2b47f5;
-  --mesh-2: #7f93ff;
-  --mesh-3: #b9c3cf;
+  --secondary: #e6e8e0;
+  --secondary-foreground: #121511;
+  --muted: #e6e8e0;
+  --muted-foreground: #4a5047;
+  --accent: #e6e8e0;
+  --accent-foreground: #121511;
+  --destructive: #b3361f;
+  --border: #d3d6cc;
+  --input: #b9bdb0;
+  --ring: #2f7a12;
+  --rule: #121511;
+  --mesh-1: #2f7a12;
+  --mesh-2: #a6f06c;
+  --mesh-3: #c9d1bf;
 }
 
 .dark {
-  --background: #101113;
-  --foreground: #ecede9;
-  --card: #16171a;
-  --card-foreground: #ecede9;
-  --popover: #16171a;
-  --popover-foreground: #ecede9;
-  --primary: #8392ff;
-  --primary-foreground: #0b0c12;
-  --secondary: #1e2024;
-  --secondary-foreground: #ecede9;
-  --muted: #1e2024;
-  --muted-foreground: #9da297;
-  --accent: #1e2024;
-  --accent-foreground: #ecede9;
+  --background: #0b0d0c;
+  --foreground: #eef2ec;
+  --card: #111511;
+  --card-foreground: #eef2ec;
+  --popover: #111511;
+  --popover-foreground: #eef2ec;
+  --primary: #a6f06c;
+  --primary-foreground: #0b0d0c;
+  --secondary: #161b16;
+  --secondary-foreground: #eef2ec;
+  --muted: #161b16;
+  --muted-foreground: #b4bdb0;
+  --accent: #161b16;
+  --accent-foreground: #eef2ec;
   --destructive: #e5664f;
-  --border: #2a2d31;
-  --input: #3a3d42;
-  --ring: #8392ff;
-  --rule: #ecede9;
-  --mesh-1: #4a5690;
-  --mesh-2: #5b6386;
-  --mesh-3: #2a2d35;
+  --border: #252d24;
+  --input: #3a4538;
+  --ring: #a6f06c;
+  --rule: #eef2ec;
+  --mesh-1: #2c4a1c;
+  --mesh-2: #1f3315;
+  --mesh-3: #141a14;
 }
 
 @layer base {
@@ -160,10 +160,10 @@
 }
 
 @utility display-name {
-  font-size: clamp(3.5rem, 1rem + 7.6vw, 9.5rem);
+  font-size: clamp(3rem, 1.5rem + 4.5vw, 6rem);
   font-weight: 700;
-  line-height: 0.86;
-  letter-spacing: -0.045em;
+  line-height: 0.98;
+  letter-spacing: -0.04em;
 }
 
 /* The one authored moment: the first viewport's modules rise into place in a
@@ -209,69 +209,6 @@
 .hairline-draw:hover::before,
 .hairline-draw:focus-visible::before {
   transform: scaleX(1);
-}
-
-/* App bands: inside the site's frame, each app's pages wear the app's own
-   design system. The variables are set on the band itself, so every token
-   utility inside it resolves to the app's palette. Crudo is light-only by
-   design; Feit-Y follows the visitor's theme like the app does. */
-.brand {
-  background: var(--background);
-  color: var(--foreground);
-}
-.brand-crudo {
-  --background: #f3ece1;
-  --foreground: #2b2723;
-  --card: #fbf7f0;
-  --muted: #efe6d8;
-  --muted-foreground: #6e665d;
-  --primary: #9e5328;
-  --primary-foreground: #ffffff;
-  --rule: #2b2723;
-  --border: #dccfbe;
-  --input: #cdbfac;
-  --ring: #c9713d;
-  --brand-mark: #c9713d;
-  font-family: var(--font-general-sans), var(--font-grotesk), sans-serif;
-  color-scheme: light;
-}
-.brand-feit-y {
-  --background: #edefe7;
-  --foreground: #141810;
-  --card: #ffffff;
-  --muted: #e3e7da;
-  --muted-foreground: #4c5547;
-  --primary: #4a6b2a;
-  --primary-foreground: #f1f4ec;
-  --rule: #141810;
-  --border: #cdd3c4;
-  --input: #b9c0ae;
-  --ring: #4a6b2a;
-  --brand-mark: #4a6b2a;
-  font-family: var(--font-outfit), var(--font-grotesk), sans-serif;
-}
-.dark .brand-feit-y {
-  --background: #0f130d;
-  --foreground: #f1f4ec;
-  --card: #1b211a;
-  --muted: #232a21;
-  --muted-foreground: #a7afa0;
-  --primary: #bcd292;
-  --primary-foreground: #12160f;
-  --rule: #f1f4ec;
-  --border: #2a3228;
-  --input: #3a4337;
-  --ring: #bcd292;
-  --brand-mark: #bcd292;
-}
-/* The bands are opaque, so they redraw the axis the page behind them hides. */
-@media (width >= 64rem) {
-  .brand .axis-col {
-    border-left: 1px solid color-mix(in srgb, var(--rule) 15%, transparent);
-  }
-}
-.brand-feit-y .tabular {
-  font-family: var(--font-plex-mono), ui-monospace, monospace;
 }
 
 /* Kept for the concept demos' marquee. */

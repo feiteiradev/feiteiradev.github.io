@@ -1,7 +1,8 @@
 import { test, expect } from '@playwright/test';
 
-// The sitemap agreed for the portfolio: a two-door home, one /work page that
-// holds apps, client work and three concepts, and an /apps index. Mirrors
+// The sitemap: a personal home (portrait hero, projects, contact), one /work
+// page that holds apps, client work and three concepts, and an /apps index.
+// /services still exists but left the menu in Dec 2026. Mirrors
 // ROUTE_SLUGS in src/lib/routes.ts.
 const SLUG = {
   work: { en: 'work', pt: 'trabalho' },
@@ -12,13 +13,13 @@ const SLUG = {
 const REMOVED = { en: ['about', 'skills', 'showcase', 'case-studies'], pt: ['sobre', 'competencias', 'trabalhos', 'casos'] };
 
 for (const locale of ['en', 'pt'] as const) {
-  test(`/${locale}/ offers the two doors and the apps as proof`, async ({ page }) => {
+  test(`/${locale}/ leads to the projects, the CV and the apps`, async ({ page }) => {
     await page.goto(`/${locale}/`);
     const main = page.locator('main');
     await expect(main.locator(`a[href="/${locale}/${SLUG.resume[locale]}/"]`).first()).toBeVisible();
-    await expect(main.locator(`a[href="/${locale}/${SLUG.services[locale]}/"]`).first()).toBeVisible();
-    for (const app of ['crudo', 'feit-y']) {
-      await expect(main.locator(`a[href="/${locale}/apps/${app}/"]`).first()).toBeVisible();
+    await expect(main.locator(`a[href="/${locale}/${SLUG.work[locale]}/"]`).first()).toBeVisible();
+    for (const app of ['x', 'y']) {
+      await expect(main.locator(`a[href="https://feitxyz.com/${locale}/${app}/"]`).first()).toBeVisible();
     }
   });
 
@@ -29,17 +30,17 @@ for (const locale of ['en', 'pt'] as const) {
     await expect(page.locator(`#showcase a[href^="/${locale}/${SLUG.work[locale]}/"]`)).toHaveCount(3);
   });
 
-  test(`/${locale}/apps/ lists both apps`, async ({ page }) => {
+  test(`/${locale}/apps/ shows feit's two apps`, async ({ page }) => {
     await page.goto(`/${locale}/apps/`);
-    for (const app of ['crudo', 'feit-y']) {
-      await expect(page.locator(`#apps a[href="/${locale}/apps/${app}/"]`)).toBeVisible();
+    for (const app of ['x', 'y']) {
+      await expect(page.locator(`#apps a[href="https://feitxyz.com/${locale}/${app}/"]`).first()).toBeVisible();
     }
   });
 
   test(`/${locale} header links every section`, async ({ page }) => {
     await page.goto(`/${locale}/`);
-    const hrefs = await page.locator('header nav a').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
-    for (const key of ['work', 'services', 'resume', 'contact'] as const) {
+    const hrefs = await page.locator('header a').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
+    for (const key of ['work', 'resume', 'contact'] as const) {
       expect(hrefs).toContain(`/${locale}/${SLUG[key][locale]}/`);
     }
     expect(hrefs).toContain(`/${locale}/apps/`);

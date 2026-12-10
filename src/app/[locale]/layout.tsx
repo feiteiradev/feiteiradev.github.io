@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Geist_Mono, Schibsted_Grotesk } from "next/font/google";
+import { Geist, Geist_Mono } from "next/font/google";
 import "../globals.css";
 import { ThemeProvider } from "./sections/components/theme-provider";
 import { QueryClientProvider } from "@tanstack/react-query";
@@ -24,10 +24,8 @@ const messagesMap: Record<Locale, typeof enMessages> = {
   pt: ptMessages,
 };
 
-// One grotesk carries the whole site, figures included (tabular where they
-// line up). Geist Mono stays only for the concept demos' own brands.
-const grotesk = Schibsted_Grotesk({
-  variable: "--font-grotesk",
+const geist = Geist({
+  variable: "--font-geist",
   subsets: ["latin", "latin-ext"],
 });
 
@@ -59,15 +57,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     { title: string; description: string; ogLocale: string }
   > = {
     en: {
-      title: "Pedro Feiteira · Custom software for small businesses",
+      title: "Pedro Feiteira · Software engineer in Lisbon",
       description:
-        "Software engineer in Portugal. I build custom software for small and medium businesses: automated workflows, websites and applications, from the first conversation to a product that is live.",
+        "Software engineer in Lisbon. I build the AI behind Aircall's customer support, and feit, two iPhone apps of my own for people who train.",
       ogLocale: "en_US",
     },
     pt: {
-      title: "Pedro Feiteira · Software à medida para PMEs",
+      title: "Pedro Feiteira · Engenheiro de software em Lisboa",
       description:
-        "Engenheiro de software em Portugal. Construo software à medida para pequenas e médias empresas: workflows automatizados, sites e aplicações, do início ao produto no ar.",
+        "Engenheiro de software em Lisboa. Construo a IA do apoio ao cliente da Aircall, e a feit, duas apps de iPhone minhas para quem treina.",
       ogLocale: "pt_PT",
     },
   };
@@ -149,7 +147,7 @@ export default async function LocaleLayout({
   return (
     <html lang={locale} suppressHydrationWarning className="scroll-smooth scroll-pt-24">
       <body
-        className={`${grotesk.variable} ${geistMono.variable} antialiased`}
+        className={`${geist.variable} ${geistMono.variable} antialiased`}
       >
         <StructuredData locale={locale} />
         <Analytics />
@@ -158,7 +156,7 @@ export default async function LocaleLayout({
             <NextIntlClientProvider messages={messages} locale={locale}>
               <ThemeProvider
                 attribute="class"
-                defaultTheme="system"
+                defaultTheme="dark"
                 enableSystem
                 disableTransitionOnChange
               >

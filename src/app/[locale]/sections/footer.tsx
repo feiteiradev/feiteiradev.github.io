@@ -4,17 +4,16 @@ import Link from "next/link"
 import { useTranslations, useLocale } from "next-intl"
 import { ArrowUp } from "lucide-react"
 import { SOCIAL_LINKS } from "../../../lib/constants"
-import { APPS, appPath, routePath } from "../../../lib/routes"
+import { appsPath, routePath } from "../../../lib/routes"
 
-const SOCIAL_NAMES: Record<string, string> = { linkedin: "LinkedIn", github: "GitHub", x: "X" }
+const SOCIAL_NAMES: Record<string, string> = { linkedin: "LinkedIn", github: "GitHub", x: "X", instagram: "Instagram" }
 
 export default function Footer() {
   const t = useTranslations("footer")
-  const tApps = useTranslations("apps")
   const locale = useLocale()
 
   const links = [
-    ...APPS.map((app) => ({ href: appPath(app, locale), label: tApps(`${app}.name`), external: false })),
+    { href: appsPath(locale), label: "feit", external: false },
     { href: routePath("privacy", locale), label: t("privacy"), external: false },
     ...SOCIAL_LINKS.map(({ href, icon }) => ({ href, label: SOCIAL_NAMES[icon], external: true })),
   ]

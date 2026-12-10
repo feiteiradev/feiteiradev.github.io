@@ -3,7 +3,7 @@
 import { usePathname, useRouter } from 'next/navigation';
 import { useLocale, useTranslations } from 'next-intl';
 import { locales, localeNames, type Locale } from '@i18n/config';
-import { APP_DOC_SLUGS, appDocFromSlug, routeKeyFromSlug, routeSlug } from '../../../../lib/routes';
+import { routeKeyFromSlug, routeSlug } from '../../../../lib/routes';
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -36,10 +36,7 @@ export default function LanguageSwitcher() {
     const [, first = '', ...tail] = rest.split('/');
     const key = first ? routeKeyFromSlug(first, locale) : null;
     const translated = key ? routeSlug(key, newLocale) : first;
-    // App documents are localised under /apps/<app>/ too: suporte <-> support.
-    const doc = first === 'apps' && tail[1] ? appDocFromSlug(tail[1], locale) : null;
-    const rest2 = doc ? [tail[0], APP_DOC_SLUGS[doc][newLocale], ...tail.slice(2)] : tail;
-    const suffix = [translated, ...rest2].filter(Boolean).join('/');
+    const suffix = [translated, ...tail].filter(Boolean).join('/');
 
     router.push(`/${newLocale}${suffix ? `/${suffix}` : ''}/`);
   };

@@ -119,7 +119,7 @@ test.describe('Home page core sections', () => {
 
     await expect(page.locator('header#home')).toBeVisible();
     await expect(page.locator('h1')).toBeVisible();
-    await expect(page.locator('main a[href="/en/apps/crudo/"]').first()).toBeVisible();
+    await expect(page.locator('main a[href="https://feitxyz.com/en/x/"]').first()).toBeVisible();
     await expect(page.locator('footer')).toBeVisible();
   });
 });
@@ -179,9 +179,14 @@ test.describe('Interactive background', () => {
       const dpr = canvas.width / canvas.clientWidth;
       const r = 150;
       const { data } = ctx.getImageData((cx - r) * dpr, (cy - r) * dpr, 2 * r * dpr, 2 * r * dpr);
+      // Whatever the accent is today (the theme's --primary), not a hard-coded hue.
+      const hex = getComputedStyle(document.documentElement).getPropertyValue('--primary').trim().slice(1);
+      const [ar, ag, ab] = [0, 2, 4].map((k) => parseInt(hex.slice(k, k + 2), 16));
       let n = 0;
-      // Ultramarine (#2b47f5): blue well above red and green, clearly opaque.
-      for (let i = 0; i < data.length; i += 4) if (data[i + 3] > 60 && data[i + 2] > data[i] + 80) n++;
+      for (let i = 0; i < data.length; i += 4) {
+        const near = Math.abs(data[i] - ar) + Math.abs(data[i + 1] - ag) + Math.abs(data[i + 2] - ab) < 90;
+        if (data[i + 3] > 60 && near) n++;
+      }
       return n;
     }, [cx, cy]);
     await expect.poll(accentPixels, { timeout: 5000 }).toBeGreaterThan(50);

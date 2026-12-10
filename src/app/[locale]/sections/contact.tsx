@@ -13,7 +13,7 @@ import { CONTACT_FORM, IDENTITY, SOCIAL_LINKS } from "../../../lib/constants"
 
 // The first thing the form asks, so a bug report and a job lead are told
 // apart at a glance. App support pages link here with ?topic=<app>.
-const TOPICS = ["project", "job", "crudo", "feit-y"] as const
+const TOPICS = ["project", "job"] as const
 type Topic = (typeof TOPICS)[number]
 
 export default function Contact() {

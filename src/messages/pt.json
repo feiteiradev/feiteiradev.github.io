@@ -1,7 +1,7 @@
 {
   "navigation": {
     "skipToContent": "Saltar para o conteúdo principal",
-    "work": "Trabalho",
+    "work": "Projetos",
     "apps": "Apps",
     "services": "Serviços",
     "resume": "Currículo",
@@ -14,20 +14,17 @@
     "mainNav": "Navegação principal"
   },
   "hero": {
-    "role": "Engenheiro de software",
-    "tagline": "Da ideia à produção, de ponta a ponta.",
-    "profileAlt": "Pedro Feiteira, engenheiro de software",
-    "doors": {
-      "hire": {
-        "title": "Está a recrutar?",
-        "body": "Currículo, experiência e o trabalho com clientes que os sustenta."
-      },
-      "build": {
-        "title": "Precisa de algo construído?",
-        "body": "O que construo para empresas, e como começar."
-      }
+    "role": "Engenheiro de software em Lisboa",
+    "intro": "Construo a IA que responde aos clientes da Aircall, e duas apps de iPhone para quem treina. Todas as partes, da primeira ideia a um produto que as pessoas usam.",
+    "primary": "Ver os meus projetos",
+    "secondary": "Ver o meu CV",
+    "now": {
+      "label": "A trabalhar agora",
+      "title": "Engenheiro na Aircall",
+      "body": "Desde setembro de 2025, através da AdvanceWorks"
     },
-    "doorsLabel": "Por onde seguir"
+    "socialLabel": "Perfis sociais",
+    "profileAlt": "Pedro Feiteira, engenheiro de software"
   },
   "experience": {
     "title": "Experiência",
@@ -321,9 +318,7 @@
       "topics": {
         "label": "Assunto",
         "project": "Um projeto",
-        "job": "Uma oferta de emprego",
-        "crudo": "Apoio Crudo",
-        "feit-y": "Apoio Feit-⁠Y"
+        "job": "Uma oferta de emprego"
       }
     },
     "validation": {
@@ -370,8 +365,8 @@
       "description": "As minhas apps iOS, trabalho para a Aircall e a EngineAI, e três sites conceito."
     },
     "apps": {
-      "title": "Apps · Pedro Feiteira",
-      "description": "A Crudo e o Feit-⁠Y, as apps iOS que desenho, construo e apoio."
+      "title": "feit · Pedro Feiteira",
+      "description": "X e Y, as duas apps de iPhone para treino que Pedro Feiteira está a construir com o nome feit."
     }
   },
   "footer": {
@@ -398,7 +393,7 @@
   "privacy": {
     "title": "Privacidade",
     "statement": "Este site só vê o que escreve no formulário de contacto.",
-    "updated": "Última atualização a 18 de setembro de 2026",
+    "updated": "Última atualização a 10 de dezembro de 2026",
     "sections": [
       {
         "heading": "Quem é o responsável",
@@ -410,7 +405,7 @@
       },
       {
         "heading": "As minhas aplicações",
-        "body": "A Crudo e o Feit-⁠Y têm cada um a sua própria política de privacidade, acessível a partir das respetivas páginas em Apps."
+        "body": "As apps da feit, X e Y, têm a sua própria política de privacidade em feitxyz.com."
       },
       {
         "heading": "Fundamento legal e conservação",
@@ -427,186 +422,29 @@
     ]
   },
   "apps": {
-    "title": "Apps",
-    "description": "Apps iOS que desenho, construo, publico e apoio por conta própria.",
-    "open": "Ver a app",
-    "comingSoon": "Brevemente na App Store",
-    "docLinks": {
-      "support": "Apoio",
-      "privacy": "Política de privacidade"
+    "title": "feit",
+    "description": "Duas apps de iPhone que estou a construir com o nome feit: o X para quem treina pessoas, o Y para quem treina. As duas estão em desenvolvimento.",
+    "status": "Em desenvolvimento",
+    "visit": "Visitar feitxyz.com",
+    "follow": "Seguir a feit no Instagram",
+    "x": {
+      "name": "X by feit",
+      "tagline": "A memória do personal trainer.",
+      "description": "Diga o que aconteceu e fica escrito: o cliente, a sessão, a nota, o lembrete.",
+      "cta": "Ver o X em feitxyz.com",
+      "screenAlt": "X, o ecrã Hoje com os clientes do dia"
     },
-    "contactCta": "Abrir o formulário de contacto",
-    "emailCta": "Enviar email",
-    "crudo": {
-      "name": "Crudo",
-      "tagline": "Do cru ao cozinhado, num só número.",
-      "description": "A Crudo converte o peso dos alimentos entre o estado cru e o cozinhado, por alimento e método de confeção, para que o valor que regista corresponda ao valor que tem na balança. Os fatores de rendimento vêm de dados publicados pelo USDA. Funciona sem Internet e não exige conta.",
-      "meta": {
-        "title": "Crudo · Peso cru e cozinhado",
-        "description": "A Crudo converte o peso dos alimentos entre cru e cozinhado, por alimento e método de confeção. Sem Internet, sem conta, para iPhone."
-      },
-      "support": {
-        "meta": {
-          "title": "Apoio Crudo",
-          "description": "Ajuda com a Crudo: como falar comigo, restaurar compras e onde ficam os seus dados."
-        },
-        "statement": "Algo não está a funcionar, ou tem uma questão sobre a Crudo? Escreva-me diretamente.",
-        "updated": "Última atualização a 21 de setembro de 2026",
-        "sections": [
-          {
-            "heading": "Como falar comigo",
-            "body": "Envie um email para pedrofeiteira.dev@gmail.com ou use o formulário de contacto. Leio tudo e respondo em dois dias úteis.\n\nSe estiver a comunicar um problema, indicar o seu dispositivo, a versão do iOS e o que estava a fazer na altura permite-me dar-lhe uma resposta útil muito mais depressa."
-          },
-          {
-            "heading": "Subscrições e restauro",
-            "body": "A base de dados completa de alimentos é uma subscrição mensal ou anual, gerida pela Apple. Se já subscreveu, neste ou noutro dispositivo, toque em Restaurar na página de subscrição e o acesso volta sem custo adicional.\n\nPara alterar ou cancelar, abra Definições › Conta Apple › Subscrições no iPhone, ou toque em Gerir subscrição nas Definições da Crudo. O cancelamento tem de ser feito pelo menos 24 horas antes do fim do período.\n\nAs gorjetas são opcionais, não desbloqueiam nada e não são restauradas.\n\nOs reembolsos são tratados pela Apple, em reportaproblem.apple.com."
-          },
-          {
-            "heading": "Os seus dados",
-            "body": "A Crudo guarda o histórico, os favoritos e as calibrações apenas no seu dispositivo. Para apagar tudo, elimine a aplicação.\n\nNão há conta para encerrar nem nada guardado num servidor."
-          }
-        ]
-      },
-      "privacy": {
-        "meta": {
-          "title": "Política de privacidade da Crudo",
-          "description": "A Crudo não recolhe dados pessoais. Tudo fica no seu dispositivo."
-        },
-        "statement": "A Crudo não recolhe absolutamente nenhum dado pessoal.",
-        "updated": "Última atualização a 21 de setembro de 2026",
-        "sections": [
-          {
-            "heading": "Quem é o responsável",
-            "body": "A Crudo é da autoria de Pedro Feiteira, engenheiro de software independente em Portugal. Para qualquer questão sobre esta página, escreva para pedrofeiteira.dev@gmail.com."
-          },
-          {
-            "heading": "O que a aplicação recolhe",
-            "body": "Nada. A Crudo funciona inteiramente offline e não tem sistema de contas.\n\nTudo o que cria na aplicação — o histórico de conversões, os favoritos e as calibrações de rendimento — fica guardado apenas no seu dispositivo e desaparece quando apaga a aplicação. Nada disso me é enviado, nem a mim nem a terceiros."
-          },
-          {
-            "heading": "Compras",
-            "body": "As subscrições e as gorjetas são tratadas exclusivamente pela Apple. Nunca vejo os seus dados de pagamento. A aplicação apenas pergunta à Apple se existe uma subscrição válida para a Conta Apple do dispositivo e guarda essa resposta localmente. A Apple comunica-me apenas totais de vendas anónimos."
-          },
-          {
-            "heading": "Notificações e Atividades Ao Vivo",
-            "body": "Se iniciar um temporizador de descongelação, a Crudo agenda notificações locais e pode mostrar uma Atividade Ao Vivo no ecrã bloqueado. São criadas e entregues no seu dispositivo, sem servidor de notificações, e nenhum dado sai do dispositivo."
-          },
-          {
-            "heading": "Se me escrever",
-            "body": "Se me contactar para pedir apoio, o que enviar fica abrangido pela página de privacidade deste site: uso-o apenas para lhe responder."
-          },
-          {
-            "heading": "Os seus direitos",
-            "body": "Ao abrigo do RGPD pode pedir-me uma cópia de tudo o que tenha a seu respeito, pedir a correção ou o apagamento desses dados, ou opor-se à sua utilização. Escreva para pedrofeiteira.dev@gmail.com.\n\nPode também apresentar queixa à Comissão Nacional de Proteção de Dados (CNPD), a autoridade de controlo portuguesa."
-          },
-          {
-            "heading": "Alterações",
-            "body": "Se esta política mudar, a versão revista aparecerá nesta página com uma nova data no topo."
-          }
-        ]
-      }
-    },
-    "feit-y": {
-      "name": "Feit-⁠Y",
-      "tagline": "A memória do seu treino.",
-      "description": "O Feit-⁠Y é um companheiro de treino com quem fala. Diga-lhe o que levantou e ele regista a série; pergunte-lhe pelo seu treino e ele responde a partir dos seus próprios registos. Cada série, cada carga, cada recorde, lembrados.",
-      "meta": {
-        "title": "Feit-⁠Y · A memória do seu treino",
-        "description": "Um companheiro de treino com quem fala. Regista as suas séries e responde a partir dos seus próprios registos. Para iPhone."
-      },
-      "support": {
-        "meta": {
-          "title": "Apoio Feit-⁠Y",
-          "description": "Ajuda com o Feit-⁠Y: como falar comigo, a sua conta, subscrições e como apagar os seus dados."
-        },
-        "statement": "Algo não está a funcionar, ou tem uma questão sobre o Feit-⁠Y? Escreva-me diretamente.",
-        "updated": "Última atualização a 18 de setembro de 2026",
-        "sections": [
-          {
-            "heading": "Como falar comigo",
-            "body": "Envie um email para pedrofeiteira.dev@gmail.com ou use o formulário de contacto. Leio tudo e respondo em dois dias úteis.\n\nSe estiver a comunicar um problema, indicar o seu dispositivo, a versão do iOS e o que disse ao assistente permite-me dar-lhe uma resposta útil muito mais depressa."
-          },
-          {
-            "heading": "A sua conta",
-            "body": "Pode entrar com email e palavra-passe, com a Google ou com a Apple.\n\nPara apagar a sua conta, abra Conta na aplicação e toque em Apagar conta. Isso apaga a conta e tudo o que ela contém — treinos, memória, registos de alimentação e fotografias de progresso — e não pode ser desfeito."
-          },
-          {
-            "heading": "Subscrições",
-            "body": "As subscrições são vendidas e cobradas pela Apple. Para alterar ou cancelar uma subscrição, abra as Definições do iPhone, toque no seu nome e depois em Subscrições. Uma subscrição cancelada mantém-se ativa até ao fim do período que já pagou.\n\nSe reinstalar a aplicação ou mudar de iPhone, entre na mesma conta e use Restaurar compras.\n\nOs reembolsos são tratados pela Apple e não por mim, em reportaproblem.apple.com."
-          },
-          {
-            "heading": "Não é aconselhamento médico",
-            "body": "O Feit-⁠Y regista o seu treino e responde a perguntas sobre ele. É orientação de treino e não aconselhamento médico: se algo lhe dói, ou tem uma condição que afeta a forma como treina, fale com um profissional de saúde."
-          }
-        ]
-      },
-      "privacy": {
-        "meta": {
-          "title": "Política de privacidade do Feit-⁠Y",
-          "description": "O que o Feit-⁠Y guarda, porquê, quem trata esses dados e como os apagar."
-        },
-        "statement": "O Feit-⁠Y guarda o que lhe diz para se lembrar do seu treino. Eis exatamente o que isso é, e como apagá-lo.",
-        "updated": "Última atualização a 18 de setembro de 2026",
-        "sections": [
-          {
-            "heading": "Quem é o responsável",
-            "body": "O Feit-⁠Y é da autoria de Pedro Feiteira, engenheiro de software independente em Portugal, responsável pelo tratamento dos seus dados. Para qualquer questão sobre esta página, escreva para pedrofeiteira.dev@gmail.com."
-          },
-          {
-            "heading": "O que o Feit-⁠Y guarda",
-            "body": "A sua conta: o seu endereço de email e a forma como entra (email e palavra-passe, Google ou Apple).\n\nO seu treino: treinos, séries, cargas, repetições, esforço, descanso e notas.\n\nO seu corpo e a sua saúde: medidas como o peso e a altura, recordes pessoais, registos de alimentação (macronutrientes e notas), as fotografias de progresso que decidir adicionar e o que diz ao assistente sobre os seus objetivos, equipamento e limitações, incluindo lesões.\n\nO que diz ao assistente: o texto de cada comando, guardado com as ações que produziu."
-          },
-          {
-            "heading": "Porquê, e com que fundamento",
-            "body": "Tudo isto serve um único fim: fazer o Feit-⁠Y funcionar para si — registar o seu treino, lembrá-lo e responder às suas perguntas sobre ele.\n\nAs medidas, as lesões e as fotografias de progresso são dados de saúde. O Feit-⁠Y só os trata com o seu consentimento explícito, que a aplicação lhe pede antes de usar o assistente pela primeira vez. Pode retirá-lo a qualquer momento apagando a sua conta."
-          },
-          {
-            "heading": "A IA que lê os seus comandos",
-            "body": "Quando fala com o assistente, o texto do seu comando, o estado do treino em curso e um breve resumo do que o Feit-⁠Y sabe sobre si são enviados para os OVHcloud AI Endpoints, que executam o modelo de pesos abertos gpt-oss-20b e devolvem as ações a realizar. A OVHcloud trata estes dados por minha conta, apenas para responder a esse pedido.\n\nNão uso os seus dados para treinar nenhum modelo."
-          },
-          {
-            "heading": "Quem mais trata os seus dados",
-            "body": "A Supabase guarda a sua conta, os seus dados e as suas fotografias, na União Europeia. A Apple ou a Google confirmam a sua identidade apenas se escolher entrar com elas. A Apple trata as subscrições e os pagamentos; nunca vejo os seus dados de pagamento.\n\nO Feit-⁠Y não tem publicidade nem SDKs de análise ou rastreio, e nunca vendo os seus dados."
-          },
-          {
-            "heading": "Durante quanto tempo, e como apagar",
-            "body": "Os seus dados são guardados enquanto a sua conta existir. Apagar a conta na aplicação — Conta, depois Apagar conta — apaga a conta e tudo o que lhe está associado, incluindo as fotografias de progresso."
-          },
-          {
-            "heading": "Os seus direitos",
-            "body": "Ao abrigo do RGPD pode pedir-me uma cópia dos seus dados, pedir a sua correção ou apagamento, limitar ou opor-se à sua utilização, ou recebê-los num formato portável. Escreva para pedrofeiteira.dev@gmail.com.\n\nPode também apresentar queixa à Comissão Nacional de Proteção de Dados (CNPD), a autoridade de controlo portuguesa."
-          },
-          {
-            "heading": "Alterações",
-            "body": "Se esta política mudar, a versão revista aparecerá nesta página com uma nova data no topo, e as alterações relevantes serão anunciadas na aplicação."
-          }
-        ]
-      }
+    "y": {
+      "name": "Y by feit",
+      "tagline": "O caderno de treino.",
+      "description": "Comece o treino, toque na série, e o Y guarda. Funciona sem rede.",
+      "cta": "Ver o Y em feitxyz.com",
+      "screenAlt": "Y, o ecrã de treino com as séries registadas"
     }
   },
   "home": {
-    "caption": "Engenheiro de software · Portugal",
-    "index": {
-      "crudo": {
-        "meta": "App iOS · SwiftUI · desenho, código e apoio",
-        "status": "Brevemente na App Store, 2026"
-      },
-      "feit-y": {
-        "meta": "App iOS · SwiftUI, FastAPI, Supabase",
-        "status": "Brevemente na App Store, 2026"
-      },
-      "aircall": {
-        "name": "Aircall",
-        "meta": "via AdvanceWorks · sistema de apoio com IA · Python, React, AWS"
-      },
-      "engineai": {
-        "name": "EngineAI",
-        "meta": "SDK em Python, testes e testes de carga · Snowflake"
-      }
-    },
-    "indexLabel": "Trabalho selecionado",
-    "appsTitle": "As minhas apps",
-    "appsIntro": "Duas apps iOS que desenho, construo, publico e apoio por conta própria, cada uma com identidade própria.",
+    "appsTitle": "O que estou a construir",
+    "appsIntro": "Duas apps de iPhone para treino, com o nome feit. As duas estão em desenvolvimento.",
     "close": {
       "title": "Contacto",
       "line": "Uma vaga para preencher, ou algo para construir?",
